@@ -1,0 +1,13 @@
+# OS Related Files:
+.DS_Store
+.file
+
+# Editors:
+node_modules
+.env
+.env
+.prod.env
+.idea
+.fleet
+.code
+.vscode

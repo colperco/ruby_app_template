@@ -1,9 +1,18 @@
 source 'https://rubygems.org'
 
-gemspec
+# gem 'sinatra'
+# gem 'rails'
+gem 'geocode'
+gem 'chronic'
+gem 'artii'
+group :development do
+  gem 'awesome_print'
+end
 
 group :development, :test do
-  gem 'rake', '~> 13.0'
-  gem 'rspec', '~> 3.0'
-  gem 'rubocop', '~> 1.21'
+  gem 'faker'
+  gem 'minitest'
+  gem 'rake'
+#  gem 'rspec'
+  gem 'rubocop', require: false
 end

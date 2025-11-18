@@ -1,18 +1,27 @@
+#!/usr/bin/ruby
+
 source 'https://rubygems.org'
 
-# gem 'sinatra'
-# gem 'rails'
-gem 'geocode'
-gem 'chronic'
 gem 'artii'
+gem 'chronic'
+gem 'geocode'
+gem 'nokogiri'
+# gem 'rails'
+# gem 'sinatra'
+
+
 group :development do
   gem 'awesome_print'
 end
 
 group :development, :test do
   gem 'faker'
+  gem 'rubocop', require: false
+end
+
+group :test do
+  gem 'cucumber'
   gem 'minitest'
   gem 'rake'
-#  gem 'rspec'
-  gem 'rubocop', require: false
+  gem 'rspec'
 end

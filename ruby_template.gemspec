@@ -8,7 +8,7 @@ Gem::Specification.new do |spec|
 
   spec.summary       = 'A Ruby project template'
   spec.description   = 'A template for Ruby projects with standard structure'
-  spec.homepage      = 'https://github.com/yourusername/ruby_template'
+  spec.homepage      = 'https://github.com/cbstodd/ruby_template'
   spec.license       = 'Apache-2.0'
   spec.required_ruby_version = '>= 3.4.7'
 

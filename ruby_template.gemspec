@@ -1,7 +1,7 @@
 require_relative './ruby_version'
 
 Gem::Specification.new do |spec|
-  spec.name          = 'ruby_template'
+  spec.name          = 'ruby_app_template'
   spec.version       = RubyTemplate::VERSION
   spec.authors       = ['Colin B. Stodd']
   spec.email         = ['cbstodd@gmail.com']

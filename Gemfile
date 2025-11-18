@@ -4,6 +4,7 @@ source 'https://rubygems.org'
 
 gem 'artii'
 gem 'chronic'
+gem 'dotenv'
 gem 'geocode'
 gem 'nokogiri'
 # gem 'rails'

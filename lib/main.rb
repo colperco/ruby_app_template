@@ -1,29 +1,33 @@
 require 'awesome_print'
+require 'artii'
 
 module App
 
   class Main
-    attr_accessor :ruby_version
+    attr_accessor :app_name, :ruby_version
 
-    def initialize(ruby_version, app_name="Ruby App Template")
-      @ruby_version = Gem::Specification.new.version
+    def initialize(app_name="Ruby App Template")
+	    # @ruby_version = Gem::Specification.new.version
+	    @ruby_version = RUBY_VERSION
       @app_name = app_name
     end
 
-    def welcome_msg
-      ap "Welcome to your App: #{@app_name}"
+    def welcome_msg(font_name='roman')
+      font = Artii::Base.new :font => font_name
+      puts font.asciify(@app_name.to_s)
     end
 
     def startup_msg
-      ap "To start your application's services make sure to run the following command/s:".center(120)
-      ap "\tRuby Version: \t#{@ruby_version}"
-      ap "1.\t bundle install"
-      ap "2.\t rubocop --start-server"
+      puts "To start your application's services make sure to run the following command/s:"
+      puts "Ruby Version: #{@ruby_version}"
+      puts "1. bundle install"
+      puts "2. rubocop --start-server"
+      puts "3. ruby ./lib/main.rb"
     end
   end
 
 end
 
-app = App::Main.new("Colin's Ruby Starter Application")
-app.welcome_msg
+app = App::Main.new()
+app.welcome_msg()
 app.startup_msg
